@@ -1,3 +1,9 @@
+dt=DateTime  
+tp=Time::Piece  
+tp=Time::Strptime  
+pt=POSIX::strptime  
+tm=Time::Moment  
+
 ```
 ================ Perl5 info  ==============
 Summary of my perl5 (revision 5 version 22 subversion 0) configuration:
